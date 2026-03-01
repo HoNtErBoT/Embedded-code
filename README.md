@@ -52,4 +52,6 @@ This repository is used to store circuit, codes and short notes as a reference t
      WIFI_PASSWORD  : Embedded54321
 -------------------------------------------------------
 
+Bluetooth Electronics Download Link : https://buymeacoffee.com/keuwl/e/431302
+
 
