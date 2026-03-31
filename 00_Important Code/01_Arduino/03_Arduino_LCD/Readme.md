@@ -52,7 +52,8 @@ DIY circuits, devices, and embedded projects.
 
 # Arduino LCD Interface Circuit
 
-![Arduino LCD Interface CKT](https://github.com/HoNtErBoT/Embedded-Circuit-importat/blob/main/03_Arduino/03_Arduino%20LCD%20Circuit.png)
+<img width="746" height="521" alt="image" src="https://github.com/user-attachments/assets/9fd3b901-03f5-46b6-8a1a-54e20bf44de7" />
+
 
 
 ## LCD Commands
